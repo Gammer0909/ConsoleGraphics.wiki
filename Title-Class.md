@@ -2,8 +2,8 @@
 
 The title class inherits the Draw class.
 
-The Title class includes the method SingleTitle()
+The Title class includes the method RenderSingleTitle()
 
-The SingleTitle() method has the following parameters:
+The RenderSingleTitle() method has the following parameters:
 
-`public static void SingleTitle(string titleText)`
+`public static void RenderSingleTitle(string titleText)`
