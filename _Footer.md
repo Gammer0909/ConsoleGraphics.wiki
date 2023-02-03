@@ -1,1 +1,1 @@
-### If you have an issue not listed here, open a ticket in the Issues Page
+### If you have an issue not listed here, open a ticket in the [Issues page](https://github.com/Gammer0909/ConsoleGraphics/issues).
