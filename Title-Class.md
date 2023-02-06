@@ -12,8 +12,6 @@ a single line title looks like this (only single line titles are currently avail
 
 (Without returns between each line)
 
-Title Class Methods
-
 ## RenderSingleTitle(string titleText)
 
 `Renders a single line title like the one above, which look like:`
