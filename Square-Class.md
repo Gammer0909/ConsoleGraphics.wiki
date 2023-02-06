@@ -1,11 +1,9 @@
 ## Square Class
 
-The Square class handles the ability to draw Squares via the RenderSquare() Method.
+The square class handles drawing squares, it has the following methods:
 
-The RenderSquare() method has the following parameters:
+RenderSquare(int width, int height)
 
-`public static void RenderSquare(int width, int highth)`
-  
- The Square class Inherits the Draw class 
-
+## RenderSquare(int width, int height)
+`Draws a square at the specified size`
 
